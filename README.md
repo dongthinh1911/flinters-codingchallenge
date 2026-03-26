@@ -1,3 +1,19 @@
+# Command Line to Run the Project
+javac src/main/java/flinters/codingchallenge/*.java; java -cp src/main/java flinters.codingchallenge.Main
+
+# Data Processing
+
+### Handling Large Data File (~1GB)
+Since the file is large (~1GB), it is not feasible to load the entire dataset into memory before processing. Therefore, `BufferedReader` is used to reduce memory usage and avoid OutOfMemory (OOM) errors.
+
+### Using Array for Computation
+After inspecting the CSV file, it was observed that the `campaign_id` values range only from CMP001 to CMP050. Therefore, an array is used for efficient computation.
+
+### Skipping Invalid Rows
+Invalid rows are skipped instead of stopping the program execution.
+
+---
+
 # Commandline chạy dự án
 javac src/main/java/flinters/codingchallenge/*.java; java -cp src/main/java flinters.codingchallenge.Main
 
